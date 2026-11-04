@@ -31,10 +31,15 @@ My primary research interest is *quantum computing*. I study the impact of quant
 
 ## Publications
 
+16. **Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA <span style="white-space: nowrap">and MA</span>**  
+   Yassine Hamoudi, Yvan Le Borgne, Shrinidhi Teganahally Sridhara  
+   *Preprint (2026).*  
+   [[PDF]](/files/publications/XXX.pdf) [[arXiv]](https://arxiv.org/abs/XXX)
+
 15. **Quantum Sampling of Random Spanning Trees via Amortized Data Structures**  
    Yassine Hamoudi, Adrian Tanasa, Shrinidhi Teganahally Sridhara  
    *Preprint (2026).*  
-   [[arXiv]](https://arxiv.org/abs/2609.40314)
+   [[PDF]](/files/publications/XXX.pdf) [[arXiv]](https://arxiv.org/abs/2609.40314)
 
 14. **Dequantization Barriers for Guided Stoquastic Hamiltonians**  
    Yassine Hamoudi, Yvan Le Borgne, Shrinidhi Teganahally Sridhara  
@@ -133,9 +138,9 @@ My primary research interest is *quantum computing*. I study the impact of quant
 * [Optimization Problems on Quantum Computers]({{site.baseurl}}/cemracs2025/), *CEMRACS Summer School*, 15-19 July 2025.
 * [Quantum Query Complexity]({{site.baseurl}}/pcmi2023/), *PCMI Graduate Summer School*, 24-28 July 2023.
 * **Introduction to Quantum Computing and Quantum Algorithms** 
+  * *Graduate Program Numerics*, Université de Bordeaux, 16 October 2024-25, 4 November 2026 [[Slides]](/files/slides/Numerics.pdf)
   * *Journée informatique quantique*, Toulouse, 29 June 2026 [[Slides]](/files/slides/JIQToulouse.pdf)
   * *Séminaire du Département Informatique*, ENS Lyon, 10 December 2025 [[Slides]](/files/slides/SIESTE.pdf)
-  * *Graduate Program Numerics*, Université de Bordeaux, 16 October 2024 & 2025 [[Slides]](/files/slides/Numerics.pdf)
   * *Summer Course on Quantum Technologies*, University of the Basque Country, 9 September 2024 [[Slides]](/files/slides/intro-qc.pdf)
 
 ## Talks
@@ -205,15 +210,15 @@ My primary research interest is *quantum computing*. I study the impact of quant
 ## Advising
 
 * Karim El Houdaigui (Research engineer) -- April 2026 to present.
-* Joseph Cunningham (Postdoctoral researcher) -- November 2025 to present.
 * Vishvajeet Nagargoje (Postdoctoral researcher) -- October 2025 to present.
 * Shrinidhi Teganahally Sridhara (PhD student), co-advised with Adrian Tanasa -- October 2024 to present. 
+* Joseph Cunningham (Postdoctoral researcher) -- November 2025 to November 2026.
 * Ananya Rajas Ranade (Undergraduate intern) -- May to July 2025.
 * Rishav Gupta (Undergraduate intern), co-advised with Adrian Tanasa -- May to July 2024.
 
 ## Service
 
-Program committee member: [QTML 2022](https://quasar.unina.it/qtml2022.html), [TQC 2023](https://tqc-conference.org/), [TQC 2024](https://tqc-conference.org/), [QCTiP 2025](https://qctip2025.com/), [QIP 2026](https://qip2026.lu.lv/), [ESA 26](https://algo-conference.org/2026/esa/), [QIP 2027](https://qipconference.org/2027/).
+Program committee member: [QTML 2022](https://quasar.unina.it/qtml2022.html), [TQC 2023](https://tqc-conference.org/), [TQC 2024](https://tqc-conference.org/), [QCTiP 2025](https://qctip2025.com/), [QIP 2026](https://qip2026.lu.lv/), [ESA 2026](https://algo-conference.org/2026/esa/), [QIP 2027](https://qipconference.org/2027/).
 
 Conference reviewer: <b>ESA</b> 23,24; <b>FCT</b> 23; <b>FOCS</b> 20,21; <b>FSTTCS</b> 20,21; <b>ICALP</b> 19,21,22,23,25,26; <b>ITCS</b> 20,25; <b>MFCS</b> 18,21,22,23,24; <b>QCTiP</b> 26; <b>QIP</b> 21,22,23,24,25; <b>SAC</b> 21; <b>SoCG</b> 22; <b>SODA</b> 21,22,23,24,25; <b>STACS</b> 21,23,24,25; <b>STOC</b> 23,24,25,26; <b>TQC</b> 22,25,26.
 
