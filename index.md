@@ -39,7 +39,7 @@ My primary research interest is *quantum computing*. I study the impact of quant
 15. **Quantum Sampling of Random Spanning Trees via Amortized Data Structures**  
    Yassine Hamoudi, Adrian Tanasa, Shrinidhi Teganahally Sridhara  
    *Preprint (2026).*  
-   [[PDF]](/files/publications/XXX.pdf) [[arXiv]](https://arxiv.org/abs/2609.40314)
+   [[PDF]](/files/publications/SpanningTree.pdf) [[arXiv]](https://arxiv.org/abs/2609.40314)
 
 14. **Dequantization Barriers for Guided Stoquastic Hamiltonians**  
    Yassine Hamoudi, Yvan Le Borgne, Shrinidhi Teganahally Sridhara  
