@@ -34,7 +34,7 @@ My primary research interest is *quantum computing*. I study the impact of quant
 16. **Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA <span style="white-space: nowrap">and MA</span>**  
    Yassine Hamoudi, Yvan Le Borgne, Shrinidhi Teganahally Sridhara  
    *Preprint (2026).*  
-   [[PDF]](/files/publications/StoqMA.pdf) [[arXiv]](https://arxiv.org/abs/XXX)
+   [[PDF]](/files/publications/StoqMA.pdf) [[arXiv]](https://arxiv.org/abs/2611.08180)
 
 15. **Quantum Sampling of Random Spanning Trees via Amortized Data Structures**  
    Yassine Hamoudi, Adrian Tanasa, Shrinidhi Teganahally Sridhara  
