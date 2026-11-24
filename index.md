@@ -29,6 +29,12 @@ My primary research interest is *quantum computing*. I study the impact of quant
 [![scholar](images/scholar.png){: style="max-width: 40px; height: auto;"}](https://scholar.google.com/citations?user=WjPv00AAAAAJ) [![orcid](images/orcid.png){: style="max-width: 40px; height: auto;"}](https://orcid.org/
 0000-0002-3762-0612) [![cv](images/cv.png){: style="max-width: 30px; height: auto;"}](/files/other/YassineHamoudi_CV.pdf) [![yt](images/yt.png){: style="max-width: 40px; height: auto;"}](https://www.youtube.com/@yassine_hamoudi)
 
+## Outreach and Tutorials
+
+* [Optimization Problems on Quantum Computers]({{site.baseurl}}/cemracs2025/), *CEMRACS Summer School*, 15-19 July 2025.
+* [Quantum Query Complexity]({{site.baseurl}}/pcmi2023/), *PCMI Graduate Summer School*, 24-28 July 2023.
+* [Introduction to Quantum Computing and Quantum Algorithms]({{site.baseurl}}/quantum/), 2024-2026.
+
 ## Publications
 
 16. **Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA <span style="white-space: nowrap">and MA</span>**  
@@ -133,16 +139,6 @@ My primary research interest is *quantum computing*. I study the impact of quant
    Undergraduate internship, 2014.  
   [[PDF (french)]](/files/other/L3thesis.pdf) [[Slides (french)]](/files/other/L3thesis-slides.pdf)
 
-## Courses
-
-* [Optimization Problems on Quantum Computers]({{site.baseurl}}/cemracs2025/), *CEMRACS Summer School*, 15-19 July 2025.
-* [Quantum Query Complexity]({{site.baseurl}}/pcmi2023/), *PCMI Graduate Summer School*, 24-28 July 2023.
-* **Introduction to Quantum Computing and Quantum Algorithms** 
-  * *Graduate Program Numerics*, Université de Bordeaux, 16 October 2024-25, 4 November 2026 [[Slides]](/files/slides/Numerics.pdf)
-  * *Journée informatique quantique*, Toulouse, 29 June 2026 [[Slides]](/files/slides/JIQToulouse.pdf)
-  * *Séminaire du Département Informatique*, ENS Lyon, 10 December 2025 [[Slides]](/files/slides/SIESTE.pdf)
-  * *Summer Course on Quantum Technologies*, University of the Basque Country, 9 September 2024 [[Slides]](/files/slides/intro-qc.pdf)
-
 ## Talks
 
 * **Dequantization Barriers for Guided Stoquastic Hamiltonians**  
@@ -220,7 +216,7 @@ My primary research interest is *quantum computing*. I study the impact of quant
 
 Program committee member: [QTML 2022](https://quasar.unina.it/qtml2022.html), [TQC 2023](https://tqc-conference.org/), [TQC 2024](https://tqc-conference.org/), [QCTiP 2025](https://qctip2025.com/), [QIP 2026](https://qip2026.lu.lv/), [ESA 2026](https://algo-conference.org/2026/esa/), [QIP 2027](https://qipconference.org/2027/).
 
-Conference reviewer: <b>ESA</b> 23,24; <b>FCT</b> 23; <b>FOCS</b> 20,21; <b>FSTTCS</b> 20,21; <b>ICALP</b> 19,21,22,23,25,26; <b>ITCS</b> 20,25; <b>MFCS</b> 18,21,22,23,24; <b>QCTiP</b> 26; <b>QIP</b> 21,22,23,24,25; <b>SAC</b> 21; <b>SoCG</b> 22; <b>SODA</b> 21,22,23,24,25; <b>STACS</b> 21,23,24,25; <b>STOC</b> 23,24,25,26; <b>TQC</b> 22,25,26.
+Conference reviewer: <b>ESA</b> 23,24; <b>FCT</b> 23; <b>FOCS</b> 20,21; <b>FSTTCS</b> 20,21; <b>ICALP</b> 19,21,22,23,25,26; <b>ITCS</b> 20,25; <b>MFCS</b> 18,21,22,23,24; <b>QCTiP</b> 26; <b>QIP</b> 21,22,23,24,25; <b>SAC</b> 21; <b>SoCG</b> 22; <b>SODA</b> 21,22,23,24,25; <b>STACS</b> 21,23,24,25; <b>STOC</b> 23,24,25,26,27; <b>TQC</b> 22,25,26.
 
 Journal reviewer: ACM Transactions on Quantum Computing, Algorithmica, Discrete Mathematics & Theoretical Computer Science, IEEE Transactions on Computers, International Journal of Quantum Information, Mathematics of Operations Research, Quantum, Quantum Information & Computation, SIAM Journal on Computing.
 
