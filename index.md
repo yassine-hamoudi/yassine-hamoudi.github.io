@@ -48,6 +48,12 @@ My primary research interest is *quantum computing*. I study the impact of quant
    *Preprint (2026).*  
    [[PDF]](/files/publications/StoqMA.pdf) [[arXiv]](https://arxiv.org/abs/2611.08180)
 
+<div style="display: flex; align-items: center; gap: 0.8em; margin: 1.5em 0; color: #777; font-size: 0.85em;">
+<span style="flex: 1; border-top: 1px solid #ccc;"></span>
+<span>↑ Papers above benefited from AI-assisted research</span>
+<span style="flex: 1; border-top: 1px solid #ccc;"></span>
+</div>
+
 15. **Quantum Sampling of Random Spanning Trees via Amortized Data Structures**  
    Yassine Hamoudi, Adrian Tanasa, Shrinidhi Teganahally Sridhara  
    *Preprint (2026).*  
