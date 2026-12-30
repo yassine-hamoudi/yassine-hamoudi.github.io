@@ -31,11 +31,17 @@ My primary research interest is *quantum computing*. I study the impact of quant
 
 ## Outreach and Tutorials
 
+* [Comment l’ordinateur quantique pourrait révolutionner notre façon de calculer](/files/other/A3_Magazine_Hamoudi.pdf), In French, *A3 Magazine*, no. 87, December 2026.
 * [Optimization Problems on Quantum Computers]({{site.baseurl}}/cemracs2025/), *CEMRACS Summer School*, 15-19 July 2025.
-* [Quantum Query Complexity]({{site.baseurl}}/pcmi2023/), *PCMI Graduate Summer School*, 24-28 July 2023.
 * [Introduction to Quantum Computing and Quantum Algorithms]({{site.baseurl}}/quantum/), 2024-2026.
+* [Quantum Query Complexity]({{site.baseurl}}/pcmi2023/), *PCMI Graduate Summer School*, 24-28 July 2023.
 
 ## Publications
+
+17. **Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning**  
+   Yassine Hamoudi, Frédéric Magniez, Thomas Vidick, Pei Wu  
+   *Preprint (2026).*  
+   [[arXiv]](http://arxiv.org/abs/2612.45339)
 
 16. **Quantum Advantage with Sign-Free Proofs: An Oracle Separation between StoqMA <span style="white-space: nowrap">and MA</span>**  
    Yassine Hamoudi, Yvan Le Borgne, Shrinidhi Teganahally Sridhara  
@@ -205,16 +211,16 @@ My primary research interest is *quantum computing*. I study the impact of quant
 
 ## Advising
 
-* Karim El Houdaigui (Research engineer) -- April 2026 to present.
 * Vishvajeet Nagargoje (Postdoctoral researcher) -- October 2025 to present.
-* Shrinidhi Teganahally Sridhara (PhD student), co-advised with Adrian Tanasa -- October 2024 to present. 
+* Shrinidhi Teganahally Sridhara (PhD student), co-advised with Adrian Tanasa -- October 2024 to present.
+* Karim El Houdaigui (Research engineer) -- April to December 2026.
 * Joseph Cunningham (Postdoctoral researcher) -- November 2025 to November 2026.
 * Ananya Rajas Ranade (Undergraduate intern) -- May to July 2025.
 * Rishav Gupta (Undergraduate intern), co-advised with Adrian Tanasa -- May to July 2024.
 
 ## Service
 
-Program committee member: [QTML 2022](https://quasar.unina.it/qtml2022.html), [TQC 2023](https://tqc-conference.org/), [TQC 2024](https://tqc-conference.org/), [QCTiP 2025](https://qctip2025.com/), [QIP 2026](https://qip2026.lu.lv/), [ESA 2026](https://algo-conference.org/2026/esa/), [QIP 2027](https://qipconference.org/2027/).
+Program committee member: [QTML 2022](https://quasar.unina.it/qtml2022.html), [TQC 2023](https://tqc-conference.org/), [TQC 2024](https://tqc-conference.org/), [QCTiP 2025](https://qctip2025.com/), [QIP 2026](https://qip2026.lu.lv/), [ESA 2026](https://algo-conference.org/2026/esa/), [QIP 2027](https://qipconference.org/2027/), FOCS 2027.
 
 Conference reviewer: <b>ESA</b> 23,24; <b>FCT</b> 23; <b>FOCS</b> 20,21; <b>FSTTCS</b> 20,21; <b>ICALP</b> 19,21,22,23,25,26; <b>ITCS</b> 20,25; <b>MFCS</b> 18,21,22,23,24; <b>QCTiP</b> 26; <b>QIP</b> 21,22,23,24,25; <b>SAC</b> 21; <b>SoCG</b> 22; <b>SODA</b> 21,22,23,24,25; <b>STACS</b> 21,23,24,25; <b>STOC</b> 23,24,25,26,27; <b>TQC</b> 22,25,26.
 
